@@ -3,6 +3,8 @@ require('dotenv').config();
 const path = require('path');
 const express = require('express');
 const cookieSession = require('cookie-session');
+const contentRoutes = require('./routes/content');
+
 
 const { requirePage } = require('./middleware/requireAuth');
 const authRoutes = require('./routes/auth');
@@ -17,6 +19,7 @@ if (!SECRET || SECRET.length < 32) {
 }
 
 const app = express();
+app.set('trust proxy', 1);
 const PUBLIC_DIR = path.join(__dirname, '..', 'public');
 
 app.use(express.json({ limit: '100kb' }));
@@ -33,6 +36,7 @@ app.use(
 
 // API routes
 app.use('/api/auth', authRoutes);
+app.use('/api/content', contentRoutes);
 
 // Page guard runs before static files, so protected HTML cannot be fetched directly
 app.use(requirePage);

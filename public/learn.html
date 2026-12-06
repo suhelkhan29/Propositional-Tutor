@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn | Propositional Logic Tutor</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Propositional Logic Tutor</h1>
+    <div>
+      <span class="muted">Signed in as <strong id="userName">...</strong></span>
+      <button id="logoutBtn" class="secondary" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="card">
+      <p class="muted"><a href="/">← Back to dashboard</a></p>
+      <p class="muted" id="setLabel">Loading lesson...</p>
+      <h2 id="slideTitle"></h2>
+      <div id="slideBody" class="slide-body"></div>
+      <p class="muted" id="counter"></p>
+
+      <div class="nav">
+        <button id="prevBtn" class="secondary" type="button" disabled>Previous</button>
+        <button id="nextBtn" type="button" disabled>Next</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/slides.js"></script>
+</body>
+</html>

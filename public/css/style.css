@@ -134,3 +134,21 @@ button.secondary {
 .tile:hover { border-color: var(--primary); }
 .tile h3 { margin: 0 0 6px; }
 .tile p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.slide-body { font-size: 1.05rem; margin-top: 12px; }
+.slide-body p { margin: 0 0 12px; }
+.slide-body ul { padding-left: 1.2rem; margin: 0 0 12px; }
+.slide-body li { margin-bottom: 8px; }
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+}
+.nav button {
+  width: auto;
+  min-width: 120px;
+  margin-top: 0;
+}
+

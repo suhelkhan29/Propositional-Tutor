@@ -1,0 +1,37 @@
+{
+  "id": 1,
+  "title": "Set 1: Syntax, connectives and precedence",
+  "source": "Russell & Norvig, Artificial Intelligence: A Modern Approach, 3rd ed., Section 7.4.1",
+  "slides": [
+    {
+      "title": "Atomic sentences",
+      "paragraphs": [
+        "Propositional logic builds sentences from proposition symbols. Each symbol stands for a proposition that is either true or false.",
+        "Symbols start with an uppercase letter and may contain letters or subscripts, for example P, Q, R, W1,3 and North.",
+        "True is the always-true proposition and False is the always-false proposition."
+      ]
+    },
+    {
+      "title": "The five connectives",
+      "paragraphs": [
+        "Complex sentences are built from simpler sentences using parentheses and connectives:"
+      ],
+      "points": [
+        "¬ (not): negation. ¬W1,3 is the negation of W1,3.",
+        "∧ (and): conjunction. Its parts are called conjuncts.",
+        "∨ (or): disjunction. It is true when either part is true, or both. Its parts are called disjuncts.",
+        "⇒ (implies): implication. The left side is the premise (antecedent) and the right side is the conclusion (consequent).",
+        "⇔ (if and only if): biconditional. It is true when both sides have the same truth value."
+      ]
+    },
+    {
+      "title": "Precedence and grouping",
+      "paragraphs": [
+        "Without parentheses, operators are read in this order, from highest to lowest: ¬, ∧, ∨, ⇒, ⇔.",
+        "So ¬A ∧ B means (¬A) ∧ B, not ¬(A ∧ B).",
+        "A literal is either an atomic sentence (a positive literal) or a negated atomic sentence (a negative literal).",
+        "When in doubt, use parentheses to make the meaning clear."
+      ]
+    }
+  ]
+}
