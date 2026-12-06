@@ -190,3 +190,32 @@ button.secondary {
 .feedback.wrong { color: var(--danger); }
 
 .tile-link { color: var(--primary); align-self: center; }
+
+
+.set-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.set-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+}
+.set-card h3 { margin: 0 0 6px; font-size: 1rem; }
+.set-card p { margin: 0; }
+.set-card.locked { opacity: 0.55; }
+
+.set-card .actions { display: flex; gap: 8px; margin-top: 14px; }
+.set-card .actions a {
+  padding: 6px 14px;
+  border: 1px solid var(--primary);
+  border-radius: 6px;
+  color: var(--primary);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.set-card .actions a:hover { background: var(--primary); color: #fff; }

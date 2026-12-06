@@ -146,6 +146,24 @@ function showResult() {
   quizEl.hidden = true;
   resultEl.hidden = false;
   $('finalScore').textContent = `${score} out of ${questions.length}`;
+  saveResult();
+}
+
+async function saveResult() {
+  const status = $('saveStatus');
+  status.textContent = 'Saving your progress...';
+
+  try {
+    const res = await fetch(`/api/progress/${setId}`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({ score, total: questions.length }),
+    });
+    status.textContent = res.ok ? 'Progress saved.' : 'Could not save progress.';
+  } catch (err) {
+    status.textContent = 'Network error. Progress was not saved.';
+  }
 }
 
 async function loadQuiz() {
