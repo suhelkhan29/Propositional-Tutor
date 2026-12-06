@@ -1,0 +1,298 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.19.0
+2 info using node@v24.21.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\.npmrc
+5 silly config load:file:C:\Users\Suhel khan Shired\.npmrc
+6 silly config load:file:C:\Program Files\nodejs\node_global\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\%USERPROFILE%\.npm-cache\_logs\2026-12-05T18_32_12_217Z-
+10 verbose logfile E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\%USERPROFILE%\.npm-cache\_logs\2026-12-05T18_32_12_217Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly reify moves {}
+15 silly audit bulk request {
+15 silly audit   accepts: [ '1.3.8' ],
+15 silly audit   'array-flatten': [ '1.1.1' ],
+15 silly audit   bcryptjs: [ '2.4.3' ],
+15 silly audit   'better-sqlite3': [ '13.2.0' ],
+15 silly audit   'body-parser': [ '1.20.9' ],
+15 silly audit   debug: [ '2.6.9', '3.2.7' ],
+15 silly audit   ms: [ '2.0.0', '2.1.3' ],
+15 silly audit   bytes: [ '3.1.2' ],
+15 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+15 silly audit   'call-bound': [ '1.0.4' ],
+15 silly audit   'content-disposition': [ '0.5.4' ],
+15 silly audit   'content-type': [ '1.0.5' ],
+15 silly audit   cookie: [ '0.7.2' ],
+15 silly audit   'cookie-session': [ '2.1.1' ],
+15 silly audit   'cookie-signature': [ '1.0.7' ],
+15 silly audit   cookies: [ '0.9.1' ],
+15 silly audit   depd: [ '2.0.0' ],
+15 silly audit   destroy: [ '1.2.0' ],
+15 silly audit   dotenv: [ '18.0.10' ],
+15 silly audit   'dunder-proto': [ '1.0.1' ],
+15 silly audit   'ee-first': [ '1.1.1' ],
+15 silly audit   encodeurl: [ '2.0.3' ],
+15 silly audit   'es-define-property': [ '1.0.1' ],
+15 silly audit   'es-errors': [ '1.3.0' ],
+15 silly audit   'es-object-atoms': [ '1.1.2' ],
+15 silly audit   'escape-html': [ '1.0.3' ],
+15 silly audit   etag: [ '1.8.1' ],
+15 silly audit   express: [ '4.22.3' ],
+15 silly audit   finalhandler: [ '1.3.2' ],
+15 silly audit   forwarded: [ '0.2.0' ],
+15 silly audit   fresh: [ '0.5.2' ],
+15 silly audit   'function-bind': [ '1.1.2' ],
+15 silly audit   'get-intrinsic': [ '1.3.0' ],
+15 silly audit   'get-proto': [ '1.0.1' ],
+15 silly audit   gopd: [ '1.2.0' ],
+15 silly audit   'has-symbols': [ '1.1.0' ],
+15 silly audit   hasown: [ '2.0.4' ],
+15 silly audit   'http-errors': [ '2.0.1' ],
+15 silly audit   'iconv-lite': [ '0.4.24' ],
+15 silly audit   inherits: [ '2.0.4' ],
+15 silly audit   'ipaddr.js': [ '1.9.1' ],
+15 silly audit   keygrip: [ '1.1.0' ],
+15 silly audit   'math-intrinsics': [ '1.1.0' ],
+15 silly audit   'media-typer': [ '0.3.0' ],
+15 silly audit   'merge-descriptors': [ '1.0.3' ],
+15 silly audit   methods: [ '1.1.2' ],
+15 silly audit   mime: [ '1.6.0' ],
+15 silly audit   'mime-db': [ '1.52.0' ],
+15 silly audit   'mime-types': [ '2.1.35' ],
+15 silly audit   negotiator: [ '0.6.3' ],
+15 silly audit   'node-addon-api': [ '8.9.2' ],
+15 silly audit   'object-inspect': [ '1.14.0' ],
+15 silly audit   'on-finished': [ '2.4.2' ],
+15 silly audit   'on-headers': [ '1.1.0' ],
+15 silly audit   parseurl: [ '1.3.3' ],
+15 silly audit   'path-to-regexp': [ '0.1.13' ],
+15 silly audit   'proxy-addr': [ '2.0.8' ],
+15 silly audit   qs: [ '6.16.2' ],
+15 silly audit   'range-parser': [ '1.2.1' ],
+15 silly audit   'raw-body': [ '2.5.3' ],
+15 silly audit   'safe-buffer': [ '5.2.1' ],
+15 silly audit   'safer-buffer': [ '2.1.2' ],
+15 silly audit   send: [ '0.19.2' ],
+15 silly audit   'serve-static': [ '1.16.3' ],
+15 silly audit   setprototypeof: [ '1.2.0' ],
+15 silly audit   'side-channel': [ '1.1.1' ],
+15 silly audit   'side-channel-list': [ '1.0.1' ],
+15 silly audit   'side-channel-map': [ '1.0.1' ],
+15 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+15 silly audit   statuses: [ '2.0.2' ],
+15 silly audit   toidentifier: [ '1.0.1' ],
+15 silly audit   tsscmp: [ '1.0.6' ],
+15 silly audit   'type-is': [ '1.6.18' ],
+15 silly audit   unpipe: [ '1.0.0' ],
+15 silly audit   'utils-merge': [ '1.0.1' ],
+15 silly audit   vary: [ '1.1.2' ]
+15 silly audit }
+16 http cache utils-merge@https://registry.npmmirror.com/utils-merge/-/utils-merge-1.0.1.tgz 0ms (cache hit)
+17 http cache type-is@https://registry.npmmirror.com/type-is/-/type-is-1.6.18.tgz 0ms (cache hit)
+18 http cache tsscmp@https://registry.npmmirror.com/tsscmp/-/tsscmp-1.0.6.tgz 0ms (cache hit)
+19 http cache unpipe@https://registry.npmmirror.com/unpipe/-/unpipe-1.0.0.tgz 0ms (cache hit)
+20 http cache statuses@https://registry.npmmirror.com/statuses/-/statuses-2.0.2.tgz 0ms (cache hit)
+21 http cache toidentifier@https://registry.npmmirror.com/toidentifier/-/toidentifier-1.0.1.tgz 0ms (cache hit)
+22 http cache side-channel-list@https://registry.npmmirror.com/side-channel-list/-/side-channel-list-1.0.1.tgz 0ms (cache hit)
+23 http cache side-channel-map@https://registry.npmmirror.com/side-channel-map/-/side-channel-map-1.0.1.tgz 0ms (cache hit)
+24 http cache setprototypeof@https://registry.npmmirror.com/setprototypeof/-/setprototypeof-1.2.0.tgz 0ms (cache hit)
+25 http cache side-channel-weakmap@https://registry.npmmirror.com/side-channel-weakmap/-/side-channel-weakmap-1.0.2.tgz 0ms (cache hit)
+26 http cache serve-static@https://registry.npmmirror.com/serve-static/-/serve-static-1.16.3.tgz 0ms (cache hit)
+27 http cache safer-buffer@https://registry.npmmirror.com/safer-buffer/-/safer-buffer-2.1.2.tgz 0ms (cache hit)
+28 http cache vary@https://registry.npmmirror.com/vary/-/vary-1.1.2.tgz 0ms (cache hit)
+29 http cache send@https://registry.npmmirror.com/send/-/send-0.19.2.tgz 0ms (cache hit)
+30 http cache safe-buffer@https://registry.npmmirror.com/safe-buffer/-/safe-buffer-5.2.1.tgz 0ms (cache hit)
+31 http cache range-parser@https://registry.npmmirror.com/range-parser/-/range-parser-1.2.1.tgz 0ms (cache hit)
+32 http cache qs@https://registry.npmmirror.com/qs/-/qs-6.16.2.tgz 0ms (cache hit)
+33 http cache side-channel@https://registry.npmmirror.com/side-channel/-/side-channel-1.1.1.tgz 0ms (cache hit)
+34 http cache proxy-addr@https://registry.npmmirror.com/proxy-addr/-/proxy-addr-2.0.8.tgz 0ms (cache hit)
+35 http cache raw-body@https://registry.npmmirror.com/raw-body/-/raw-body-2.5.3.tgz 0ms (cache hit)
+36 http cache path-to-regexp@https://registry.npmmirror.com/path-to-regexp/-/path-to-regexp-0.1.13.tgz 0ms (cache hit)
+37 http cache parseurl@https://registry.npmmirror.com/parseurl/-/parseurl-1.3.3.tgz 0ms (cache hit)
+38 http cache on-finished@https://registry.npmmirror.com/on-finished/-/on-finished-2.4.2.tgz 0ms (cache hit)
+39 http cache object-inspect@https://registry.npmmirror.com/object-inspect/-/object-inspect-1.14.0.tgz 0ms (cache hit)
+40 http cache node-addon-api@https://registry.npmmirror.com/node-addon-api/-/node-addon-api-8.9.2.tgz 0ms (cache hit)
+41 http cache negotiator@https://registry.npmmirror.com/negotiator/-/negotiator-0.6.3.tgz 0ms (cache hit)
+42 http cache on-headers@https://registry.npmmirror.com/on-headers/-/on-headers-1.1.0.tgz 0ms (cache hit)
+43 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.1.3.tgz 0ms (cache hit)
+44 http cache mime-types@https://registry.npmmirror.com/mime-types/-/mime-types-2.1.35.tgz 0ms (cache hit)
+45 http cache methods@https://registry.npmmirror.com/methods/-/methods-1.1.2.tgz 0ms (cache hit)
+46 http cache mime@https://registry.npmmirror.com/mime/-/mime-1.6.0.tgz 0ms (cache hit)
+47 http cache mime-db@https://registry.npmmirror.com/mime-db/-/mime-db-1.52.0.tgz 0ms (cache hit)
+48 http cache media-typer@https://registry.npmmirror.com/media-typer/-/media-typer-0.3.0.tgz 0ms (cache hit)
+49 http cache merge-descriptors@https://registry.npmmirror.com/merge-descriptors/-/merge-descriptors-1.0.3.tgz 0ms (cache hit)
+50 http cache keygrip@https://registry.npmmirror.com/keygrip/-/keygrip-1.1.0.tgz 0ms (cache hit)
+51 http cache ipaddr.js@https://registry.npmmirror.com/ipaddr.js/-/ipaddr.js-1.9.1.tgz 0ms (cache hit)
+52 http cache inherits@https://registry.npmmirror.com/inherits/-/inherits-2.0.4.tgz 0ms (cache hit)
+53 http cache math-intrinsics@https://registry.npmmirror.com/math-intrinsics/-/math-intrinsics-1.1.0.tgz 0ms (cache hit)
+54 http cache iconv-lite@https://registry.npmmirror.com/iconv-lite/-/iconv-lite-0.4.24.tgz 0ms (cache hit)
+55 http cache http-errors@https://registry.npmmirror.com/http-errors/-/http-errors-2.0.1.tgz 0ms (cache hit)
+56 http cache has-symbols@https://registry.npmmirror.com/has-symbols/-/has-symbols-1.1.0.tgz 0ms (cache hit)
+57 http cache gopd@https://registry.npmmirror.com/gopd/-/gopd-1.2.0.tgz 0ms (cache hit)
+58 http cache get-proto@https://registry.npmmirror.com/get-proto/-/get-proto-1.0.1.tgz 0ms (cache hit)
+59 http cache hasown@https://registry.npmmirror.com/hasown/-/hasown-2.0.4.tgz 0ms (cache hit)
+60 http cache get-intrinsic@https://registry.npmmirror.com/get-intrinsic/-/get-intrinsic-1.3.0.tgz 0ms (cache hit)
+61 http cache function-bind@https://registry.npmmirror.com/function-bind/-/function-bind-1.1.2.tgz 0ms (cache hit)
+62 http cache forwarded@https://registry.npmmirror.com/forwarded/-/forwarded-0.2.0.tgz 0ms (cache hit)
+63 http cache finalhandler@https://registry.npmmirror.com/finalhandler/-/finalhandler-1.3.2.tgz 0ms (cache hit)
+64 http cache etag@https://registry.npmmirror.com/etag/-/etag-1.8.1.tgz 0ms (cache hit)
+65 http cache fresh@https://registry.npmmirror.com/fresh/-/fresh-0.5.2.tgz 0ms (cache hit)
+66 http cache express@https://registry.npmmirror.com/express/-/express-4.22.3.tgz 0ms (cache hit)
+67 http cache escape-html@https://registry.npmmirror.com/escape-html/-/escape-html-1.0.3.tgz 0ms (cache hit)
+68 http cache es-errors@https://registry.npmmirror.com/es-errors/-/es-errors-1.3.0.tgz 0ms (cache hit)
+69 http cache es-define-property@https://registry.npmmirror.com/es-define-property/-/es-define-property-1.0.1.tgz 0ms (cache hit)
+70 http cache encodeurl@https://registry.npmmirror.com/encodeurl/-/encodeurl-2.0.3.tgz 0ms (cache hit)
+71 http cache es-object-atoms@https://registry.npmmirror.com/es-object-atoms/-/es-object-atoms-1.1.2.tgz 0ms (cache hit)
+72 http cache ee-first@https://registry.npmmirror.com/ee-first/-/ee-first-1.1.1.tgz 0ms (cache hit)
+73 http cache dunder-proto@https://registry.npmmirror.com/dunder-proto/-/dunder-proto-1.0.1.tgz 0ms (cache hit)
+74 http cache destroy@https://registry.npmmirror.com/destroy/-/destroy-1.2.0.tgz 0ms (cache hit)
+75 http cache depd@https://registry.npmmirror.com/depd/-/depd-2.0.0.tgz 0ms (cache hit)
+76 http cache dotenv@https://registry.npmmirror.com/dotenv/-/dotenv-18.0.10.tgz 0ms (cache hit)
+77 http cache cookies@https://registry.npmmirror.com/cookies/-/cookies-0.9.1.tgz 0ms (cache hit)
+78 http cache debug@https://registry.npmmirror.com/debug/-/debug-3.2.7.tgz 0ms (cache hit)
+79 http cache cookie@https://registry.npmmirror.com/cookie/-/cookie-0.7.2.tgz 0ms (cache hit)
+80 http cache cookie-signature@https://registry.npmmirror.com/cookie-signature/-/cookie-signature-1.0.7.tgz 0ms (cache hit)
+81 http cache content-type@https://registry.npmmirror.com/content-type/-/content-type-1.0.5.tgz 0ms (cache hit)
+82 http cache call-bound@https://registry.npmmirror.com/call-bound/-/call-bound-1.0.4.tgz 0ms (cache hit)
+83 http cache content-disposition@https://registry.npmmirror.com/content-disposition/-/content-disposition-0.5.4.tgz 0ms (cache hit)
+84 http cache call-bind-apply-helpers@https://registry.npmmirror.com/call-bind-apply-helpers/-/call-bind-apply-helpers-1.0.2.tgz 0ms (cache hit)
+85 http cache body-parser@https://registry.npmmirror.com/body-parser/-/body-parser-1.20.9.tgz 0ms (cache hit)
+86 http cache better-sqlite3@https://registry.npmmirror.com/better-sqlite3/-/better-sqlite3-13.2.0.tgz 0ms (cache hit)
+87 http cache bytes@https://registry.npmmirror.com/bytes/-/bytes-3.1.2.tgz 0ms (cache hit)
+88 http cache cookie-session@https://registry.npmmirror.com/cookie-session/-/cookie-session-2.1.1.tgz 0ms (cache hit)
+89 http cache bcryptjs@https://registry.npmmirror.com/bcryptjs/-/bcryptjs-2.4.3.tgz 0ms (cache hit)
+90 http cache array-flatten@https://registry.npmmirror.com/array-flatten/-/array-flatten-1.1.1.tgz 0ms (cache hit)
+91 http cache accepts@https://registry.npmmirror.com/accepts/-/accepts-1.3.8.tgz 0ms (cache hit)
+92 http cache debug@https://registry.npmmirror.com/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+93 http cache debug@https://registry.npmmirror.com/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+94 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+95 http cache debug@https://registry.npmmirror.com/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+96 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+97 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+98 http cache ms@https://registry.npmmirror.com/ms/-/ms-2.0.0.tgz 0ms (cache hit)
+99 http cache debug@https://registry.npmmirror.com/debug/-/debug-2.6.9.tgz 0ms (cache hit)
+100 info run better-sqlite3@13.2.0 install node_modules/better-sqlite3 node-gyp rebuild
+101 http fetch POST 404 https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk 961ms
+102 verbose audit error HttpErrorGeneral: 404 Not Found - POST https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk - [NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet
+102 verbose audit error     at C:\Program Files\nodejs\node_modules\npm\node_modules\npm-registry-fetch\lib\check-response.js:103:15
+102 verbose audit error     at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+102 verbose audit error     at async #getReport (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:334:19)
+102 verbose audit error     at async AuditReport.run (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\audit-report.js:101:19) {
+102 verbose audit error   headers: [Object: null prototype] {
+102 verbose audit error     server: [ 'Tengine' ],
+102 verbose audit error     date: [ 'Sat, 05 Dec 2026 18:32:09 GMT' ],
+102 verbose audit error     'content-type': [ 'application/json' ],
+102 verbose audit error     'transfer-encoding': [ 'chunked' ],
+102 verbose audit error     connection: [ 'keep-alive' ],
+102 verbose audit error     'strict-transport-security': [ 'max-age=5184000' ],
+102 verbose audit error     via: [ 'ens-cache38.sg41[,404666]' ],
+102 verbose audit error     'timing-allow-origin': [ '*' ],
+102 verbose audit error     eagleid: [ '2b6da5ac17964955299748842e' ],
+102 verbose audit error     'x-fetch-attempts': [ '1' ]
+102 verbose audit error   },
+102 verbose audit error   statusCode: 404,
+102 verbose audit error   code: 'E404',
+102 verbose audit error   method: 'POST',
+102 verbose audit error   uri: 'https://registry.npmmirror.com/-/npm/v1/security/advisories/bulk',
+102 verbose audit error   body: {
+102 verbose audit error     error: '[NOT_IMPLEMENTED] /-/npm/v1/security/* not implemented yet'
+102 verbose audit error   },
+102 verbose audit error   pkgid: undefined
+102 verbose audit error }
+103 silly audit error [object Object]
+104 silly audit report null
+105 info run better-sqlite3@13.2.0 install { code: 1, signal: null }
+106 warn cleanup Failed to remove some directories [
+106 warn cleanup   [
+106 warn cleanup     '\\\\?\\E:\\Suhel\\Eng\\Sem 5\\AI\\Project\\ai_proj_d2\\propositional-tutor-phase1\\propositional-tutor\\node_modules\\body-parser',
+106 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\node_modules\body-parser'] {
+106 warn cleanup       errno: -4048,
+106 warn cleanup       code: 'EPERM',
+106 warn cleanup       syscall: 'rmdir',
+106 warn cleanup       path: 'E:\\Suhel\\Eng\\Sem 5\\AI\\Project\\ai_proj_d2\\propositional-tutor-phase1\\propositional-tutor\\node_modules\\body-parser'
+106 warn cleanup     }
+106 warn cleanup   ],
+106 warn cleanup   [
+106 warn cleanup     '\\\\?\\E:\\Suhel\\Eng\\Sem 5\\AI\\Project\\ai_proj_d2\\propositional-tutor-phase1\\propositional-tutor\\node_modules',
+106 warn cleanup     [Error: EPERM: operation not permitted, rmdir 'E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\node_modules\send\node_modules\debug\node_modules'] {
+106 warn cleanup       errno: -4048,
+106 warn cleanup       code: 'EPERM',
+106 warn cleanup       syscall: 'rmdir',
+106 warn cleanup       path: 'E:\\Suhel\\Eng\\Sem 5\\AI\\Project\\ai_proj_d2\\propositional-tutor-phase1\\propositional-tutor\\node_modules\\send\\node_modules\\debug\\node_modules'
+106 warn cleanup     }
+106 warn cleanup   ]
+106 warn cleanup ]
+107 verbose stack Error: command failed
+107 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:22:22)
+107 verbose stack     at spawnWithShell (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:124:10)
+107 verbose stack     at promiseSpawn (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\promise-spawn\lib\index.js:12:12)
+107 verbose stack     at runScriptPkg (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script-pkg.js:79:13)
+107 verbose stack     at runScript (C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\run-script\lib\run-script.js:9:12)
+107 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\@npmcli\arborist\lib\arborist\rebuild.js:348:17
+107 verbose stack     at run (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:67:22)
+107 verbose stack     at C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:84:9
+107 verbose stack     at new Promise (<anonymous>)
+107 verbose stack     at callLimit (C:\Program Files\nodejs\node_modules\npm\node_modules\promise-call-limit\dist\commonjs\index.js:35:69)
+108 verbose pkgid better-sqlite3@13.2.0
+109 error code 1
+110 error path E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\node_modules\better-sqlite3
+111 error command failed
+112 error command C:\WINDOWS\system32\cmd.exe /d /s /c node-gyp rebuild
+113 error gyp info it worked if it ends with ok
+113 error gyp info using node-gyp@12.4.0
+113 error gyp info using node@24.21.0 | win32 | x64
+113 error gyp info find Python using Python version 3.14.4 found at "C:\Python314\python.exe"
+113 error gyp ERR! find VS 
+113 error gyp ERR! find VS --msvs_version was not set on the command line
+113 error gyp ERR! find VS VCINSTALLDIR not set, not running in VS Command Prompt
+113 error gyp ERR! find VS could not use PowerShell to find Visual Studio 2017 or newer, try re-running with '--loglevel silly' for more details.
+113 error gyp ERR! find VS 
+113 error gyp ERR! find VS Failure details: undefined
+113 error gyp ERR! find VS could not use PowerShell to find Visual Studio 2017 or newer, try re-running with '--loglevel silly' for more details.
+113 error gyp ERR! find VS 
+113 error gyp ERR! find VS Failure details: undefined
+113 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+113 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+113 error gyp ERR! find VS not looking for VS2017 as it is only supported up to Node.js 21
+113 error gyp ERR! find VS not looking for VS2015 as it is only supported up to Node.js 18
+113 error gyp ERR! find VS not looking for VS2013 as it is only supported up to Node.js 8
+113 error gyp ERR! find VS 
+113 error gyp ERR! find VS **************************************************************
+113 error gyp ERR! find VS You need to install the latest version of Visual Studio
+113 error gyp ERR! find VS including the "Desktop development with C++" workload.
+113 error gyp ERR! find VS For more information consult the documentation at:
+113 error gyp ERR! find VS https://github.com/nodejs/node-gyp#on-windows
+113 error gyp ERR! find VS **************************************************************
+113 error gyp ERR! find VS 
+113 error gyp ERR! configure error 
+113 error gyp ERR! stack Error: Could not find any Visual Studio installation to use
+113 error gyp ERR! stack at VisualStudioFinder.fail (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\find-visualstudio.js:118:11)
+113 error gyp ERR! stack at VisualStudioFinder.findVisualStudio (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\find-visualstudio.js:74:17)
+113 error gyp ERR! stack at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+113 error gyp ERR! stack at async createBuildDir (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\lib\configure.js:112:18)
+113 error gyp ERR! stack at async run (C:\Program Files\nodejs\node_modules\npm\node_modules\node-gyp\bin\node-gyp.js:81:18)
+113 error gyp ERR! System Windows_NT 10.0.26300
+113 error gyp ERR! command "C:\\Program Files\\nodejs\\node.exe" "C:\\Program Files\\nodejs\\node_modules\\npm\\node_modules\\node-gyp\\bin\\node-gyp.js" "rebuild"
+113 error gyp ERR! cwd E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\node_modules\better-sqlite3
+113 error gyp ERR! node -v v24.21.0
+113 error gyp ERR! node-gyp -v v12.4.0
+113 error gyp ERR! $npm_package_name better-sqlite3
+113 error gyp ERR! $npm_package_version 13.2.0
+113 error gyp ERR! not ok
+114 silly unfinished npm timer reify 1796495533222
+115 silly unfinished npm timer reify:build 1796495533997
+116 silly unfinished npm timer build 1796495533997
+117 silly unfinished npm timer build:deps 1796495533997
+118 silly unfinished npm timer build:run:install 1796495534009
+119 silly unfinished npm timer build:run:install:node_modules/better-sqlite3 1796495534009
+120 verbose cwd E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor
+121 verbose os Windows_NT 10.0.26300
+122 verbose node v24.21.0
+123 verbose npm  v11.19.0
+124 verbose exit 1
+125 verbose code 1
+126 error A complete log of this run can be found in: E:\Suhel\Eng\Sem 5\AI\Project\ai_proj_d2\propositional-tutor-phase1\propositional-tutor\%USERPROFILE%\.npm-cache\_logs\2026-12-05T18_32_12_217Z-debug-0.log
