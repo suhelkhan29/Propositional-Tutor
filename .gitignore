@@ -4,3 +4,5 @@ data/
 *.db
 *.db-wal
 *.db-shm
+project-dump.txt
+%USERPROFILE%/
