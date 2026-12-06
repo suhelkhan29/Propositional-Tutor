@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz | Propositional Logic Tutor</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Propositional Logic Tutor</h1>
+    <div>
+      <span class="muted">Signed in as <strong id="userName">...</strong></span>
+      <button id="logoutBtn" class="secondary" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="card" id="quiz">
+      <p class="muted"><a href="/">← Back to dashboard</a></p>
+      <p class="muted" id="setLabel">Loading quiz...</p>
+      <p class="muted" id="counter"></p>
+      <h2 id="questionText"></h2>
+
+      <div id="answers"></div>
+      <p id="feedback" class="feedback"></p>
+
+      <div class="nav">
+        <span></span>
+        <button id="checkBtn" type="button" disabled>Check answer</button>
+        <button id="nextBtn" type="button" hidden>Next</button>
+      </div>
+    </div>
+
+    <div class="card" id="result" hidden>
+      <h2>Quiz complete</h2>
+      <p>Your score: <strong id="finalScore"></strong></p>
+      <div class="nav">
+        <button id="retryBtn" class="secondary" type="button">Try again</button>
+        <a class="tile-link" href="/">Back to dashboard</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/quiz.js"></script>
+</body>
+</html>

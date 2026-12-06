@@ -33,5 +33,58 @@
         "When in doubt, use parentheses to make the meaning clear."
       ]
     }
+    ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "Which symbol stands for conjunction (and)?",
+      "options": ["∨", "∧", "⇒", "⇔"],
+      "answer": 1,
+      "explanation": "∧ is the conjunction symbol. Its parts are called conjuncts."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "In ¬A ∧ B, which operator binds most tightly?",
+      "options": ["¬", "∧", "⇒", "⇔"],
+      "answer": 0,
+      "explanation": "¬ has the highest precedence, so ¬A ∧ B means (¬A) ∧ B."
+    },
+    {
+      "id": 3,
+      "type": "truefalse",
+      "question": "The ∨ connective is exclusive: P ∨ Q is false when both P and Q are true.",
+      "answer": false,
+      "explanation": "∨ is inclusive. It is true when P is true, Q is true, or both. Exclusive or (xor) is the one that is false when both are true."
+    },
+    {
+      "id": 4,
+      "type": "match",
+      "question": "Match each connective to its name.",
+      "pairs": [
+        { "left": "¬", "right": "Negation" },
+        { "left": "∧", "right": "Conjunction" },
+        { "left": "∨", "right": "Disjunction" },
+        { "left": "⇒", "right": "Implication" },
+        { "left": "⇔", "right": "Biconditional" }
+      ],
+      "explanation": "¬ negates, ∧ is conjunction (and), ∨ is disjunction (or), ⇒ is implication (if-then), and ⇔ is biconditional (if and only if)."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "In P ⇒ Q, what is Q called?",
+      "options": ["Premise", "Antecedent", "Consequent", "Literal"],
+      "answer": 2,
+      "explanation": "Q is the conclusion, or consequent. P is the premise, or antecedent."
+    },
+    {
+      "id": 6,
+      "type": "truefalse",
+      "question": "A negative literal is a negated atomic sentence, such as ¬W1,3.",
+      "answer": true,
+      "explanation": "A literal is an atomic sentence (positive literal) or a negated atomic sentence (negative literal)."
+    }
   ]
 }

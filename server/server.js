@@ -4,6 +4,7 @@ const path = require('path');
 const express = require('express');
 const cookieSession = require('cookie-session');
 const contentRoutes = require('./routes/content');
+const quizRoutes = require('./routes/quiz');
 
 
 const { requirePage } = require('./middleware/requireAuth');
@@ -37,6 +38,7 @@ app.use(
 // API routes
 app.use('/api/auth', authRoutes);
 app.use('/api/content', contentRoutes);
+app.use('/api/quiz', quizRoutes);
 
 // Page guard runs before static files, so protected HTML cannot be fetched directly
 app.use(requirePage);

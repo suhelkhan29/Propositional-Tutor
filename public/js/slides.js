@@ -40,7 +40,7 @@ function render() {
 function next() {
   if (!slides.length) return;
   if (current === slides.length - 1) {
-    window.location.href = '/'; // Phase 3 will send the student to the quiz here
+        window.location.href = `/quiz.html?set=${setId}`; // Phase 3 will send the student to the quiz here
     return;
   }
   current++;
