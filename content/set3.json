@@ -1,0 +1,91 @@
+{
+  "id": 3,
+  "title": "Set 3: Equivalences and laws",
+  "source": "Russell & Norvig, Artificial Intelligence: A Modern Approach, 3rd ed., Section 7.5 (Figure 7.11)",
+  "slides": [
+    {
+      "title": "Logical equivalence",
+      "paragraphs": [
+        "Two sentences α and β are logically equivalent, written α ≡ β, if they are true in the same set of models.",
+        "Equivalences play the same role in logic as identities play in arithmetic. They let us rewrite a sentence into a different form with the same meaning.",
+        "Equivalence holds exactly when each sentence entails the other: α ≡ β if and only if α ⊨ β and β ⊨ α."
+      ]
+    },
+    {
+      "title": "Commutativity, associativity and double negation",
+      "points": [
+        "Commutativity: α ∧ β ≡ β ∧ α, and α ∨ β ≡ β ∨ α.",
+        "Associativity: (α ∧ β) ∧ γ ≡ α ∧ (β ∧ γ), and the same for ∨.",
+        "Double-negation elimination: ¬(¬α) ≡ α."
+      ],
+      "paragraphs": [
+        "For ∧ and ∨, the order of the parts and the grouping of the parts do not change the meaning."
+      ]
+    },
+    {
+      "title": "Implication, biconditional, De Morgan and distributivity",
+      "points": [
+        "Contraposition: α ⇒ β ≡ ¬β ⇒ ¬α.",
+        "Implication elimination: α ⇒ β ≡ ¬α ∨ β.",
+        "Biconditional elimination: α ⇔ β ≡ (α ⇒ β) ∧ (β ⇒ α).",
+        "De Morgan: ¬(α ∧ β) ≡ ¬α ∨ ¬β, and ¬(α ∨ β) ≡ ¬α ∧ ¬β.",
+        "Distributivity: α ∧ (β ∨ γ) ≡ (α ∧ β) ∨ (α ∧ γ), and α ∨ (β ∧ γ) ≡ (α ∨ β) ∧ (α ∨ γ)."
+      ],
+      "paragraphs": [
+        "Use these laws to rewrite a sentence into a simpler form before you check it with a truth table."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "Which law says that ¬(P ∧ Q) ≡ (¬P ∨ ¬Q)?",
+      "options": ["De Morgan", "Contraposition", "Distributivity", "Double-negation elimination"],
+      "answer": 0,
+      "explanation": "This is the De Morgan law for ∧. Negation turns ∧ into ∨."
+    },
+    {
+      "id": 2,
+      "type": "truefalse",
+      "question": "The sentence α ⇒ β is equivalent to ¬β ⇒ ¬α.",
+      "answer": true,
+      "explanation": "This is contraposition. An implication and its contrapositive always have the same truth value."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "question": "Using implication elimination, which sentence is equivalent to P ⇒ Q?",
+      "options": ["¬P ∨ Q", "P ∨ ¬Q", "¬P ∧ Q", "P ∧ ¬Q"],
+      "answer": 0,
+      "explanation": "α ⇒ β ≡ ¬α ∨ β. With α = P and β = Q, the result is ¬P ∨ Q."
+    },
+    {
+      "id": 4,
+      "type": "truefalse",
+      "question": "¬(P ∨ Q) is equivalent to (¬P ∨ ¬Q).",
+      "answer": false,
+      "explanation": "The correct De Morgan law for ∨ is ¬(P ∨ Q) ≡ (¬P ∧ ¬Q). The connective changes from ∨ to ∧."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "Which sentence is equivalent to P ∧ (Q ∨ R)?",
+      "options": ["(P ∧ Q) ∨ (P ∧ R)", "(P ∨ Q) ∧ (P ∨ R)", "(P ∧ Q) ∧ (P ∧ R)", "(P ∨ Q) ∨ (P ∨ R)"],
+      "answer": 0,
+      "explanation": "This is distributivity of ∧ over ∨. Option 2 is not equivalent: with P true and Q and R false, the original is false but option 2 is true."
+    },
+    {
+      "id": 6,
+      "type": "match",
+      "question": "Match each sentence to the law it illustrates.",
+      "pairs": [
+        { "left": "¬(¬P)", "right": "Double-negation elimination" },
+        { "left": "P ∧ Q", "right": "Commutativity of ∧" },
+        { "left": "P ⇔ Q", "right": "Biconditional elimination" },
+        { "left": "P ⇒ Q", "right": "Implication elimination" }
+      ],
+      "explanation": "Each law gives an equivalent form. For example, P ⇒ Q becomes ¬P ∨ Q, and P ⇔ Q becomes (P ⇒ Q) ∧ (Q ⇒ P)."
+    }
+  ]
+}

@@ -6,17 +6,33 @@ const { requireAuth } = require('../middleware/requireAuth');
 const router = express.Router();
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// Letters only (any language), with single spaces between words. No digits or symbols.
+const NAME_RE = /^\p{L}+(?: \p{L}+)*$/u;
+
+const PASSWORD_RULES = [
+  { test: (p) => p.length >= 8, message: 'at least 8 characters' },
+  { test: (p) => /[A-Z]/.test(p), message: 'an uppercase letter' },
+  { test: (p) => /[a-z]/.test(p), message: 'a lowercase letter' },
+  { test: (p) => /[0-9]/.test(p), message: 'a number' },
+  { test: (p) => /[^A-Za-z0-9]/.test(p), message: 'a special character' },
+];
+
 // POST /api/auth/register  { name, email, password }
 router.post('/register', (req, res) => {
-  const name = String(req.body.name || '').trim();
+  const name = String(req.body.name || '').trim().replace(/\s+/g, ' ');
   const email = String(req.body.email || '').trim().toLowerCase();
   const password = String(req.body.password || '');
 
-  if (!name || !EMAIL_RE.test(email)) {
-    return res.status(400).json({ error: 'Enter your name and a valid email address.' });
+  if (!NAME_RE.test(name) || name.length > 60) {
+    return res.status(400).json({ error: 'Name can contain only letters and single spaces.' });
   }
-  if (password.length < 8) {
-    return res.status(400).json({ error: 'Password must be at least 8 characters.' });
+  if (!EMAIL_RE.test(email)) {
+    return res.status(400).json({ error: 'Enter a valid email address.' });
+  }
+
+  const missing = PASSWORD_RULES.filter((rule) => !rule.test(password)).map((rule) => rule.message);
+  if (missing.length) {
+    return res.status(400).json({ error: `Password needs ${missing.join(', ')}.` });
   }
 
   const exists = db.prepare('SELECT id FROM users WHERE email = ?').get(email);
@@ -53,7 +69,7 @@ router.post('/logout', (req, res) => {
   res.json({ ok: true });
 });
 
-// GET /api/auth/me  (used by the login gate in auth.js)
+// GET /api/auth/me
 router.get('/me', requireAuth, (req, res) => {
   const user = db
     .prepare('SELECT id, name, email FROM users WHERE id = ?')
@@ -64,5 +80,26 @@ router.get('/me', requireAuth, (req, res) => {
   }
   res.json({ user });
 });
+// POST /api/auth/change-password  { currentPassword, newPassword }
+router.post('/change-password', requireAuth, (req, res) => {
+  const current = String(req.body.currentPassword || '');
+  const next = String(req.body.newPassword || '');
 
+  const user = db.prepare('SELECT password_hash FROM users WHERE id = ?').get(req.session.userId);
+  if (!user || !bcrypt.compareSync(current, user.password_hash)) {
+    return res.status(400).json({ error: 'Your current password is wrong.' });
+  }
+
+  const missing = PASSWORD_RULES.filter((rule) => !rule.test(next)).map((rule) => rule.message);
+  if (missing.length) {
+    return res.status(400).json({ error: `New password needs ${missing.join(', ')}.` });
+  }
+  if (next === current) {
+    return res.status(400).json({ error: 'New password must be different from the current one.' });
+  }
+
+  const hash = bcrypt.hashSync(next, 10);
+  db.prepare('UPDATE users SET password_hash = ? WHERE id = ?').run(hash, req.session.userId);
+  res.json({ ok: true });
+});
 module.exports = router;

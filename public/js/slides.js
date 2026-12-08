@@ -6,9 +6,19 @@ const bodyEl = document.getElementById('slideBody');
 const counter = document.getElementById('counter');
 const prevBtn = document.getElementById('prevBtn');
 const nextBtn = document.getElementById('nextBtn');
+const dotsEl = document.getElementById('dots');
 
 let slides = [];
 let current = 0;
+
+function renderDots() {
+  dotsEl.replaceChildren();
+  slides.forEach((_, i) => {
+    const dot = document.createElement('span');
+    dot.className = 'dot' + (i === current ? ' active' : i < current ? ' done' : '');
+    dotsEl.append(dot);
+  });
+}
 
 function render() {
   const slide = slides[current];
@@ -35,6 +45,7 @@ function render() {
   prevBtn.disabled = current === 0;
   nextBtn.textContent = current === slides.length - 1 ? 'Finish' : 'Next';
   nextBtn.disabled = false;
+  renderDots();
 }
 
 function next() {

@@ -1,0 +1,91 @@
+{
+  "id": 2,
+  "title": "Set 2: Semantics and truth tables",
+  "source": "Russell & Norvig, Artificial Intelligence: A Modern Approach, 3rd ed., Section 7.4.2",
+  "slides": [
+    {
+      "title": "Models and truth values",
+      "paragraphs": [
+        "A model is an assignment of true or false to every proposition symbol. Given a model, we can compute the truth value of any sentence.",
+        "If a sentence uses n symbols, there are 2 to the power n models. With three symbols there are 8 models.",
+        "Models are mathematical objects. The symbol P can stand for 'there is a pit in [1,2]' or for 'I am in Paris today', and the logic works the same way."
+      ]
+    },
+    {
+      "title": "Truth tables for the connectives",
+      "paragraphs": [
+        "The meaning of each connective is given by a truth table. It lists the truth value of the result for every combination of the inputs P and Q:"
+      ],
+      "points": [
+        "¬P is true if and only if P is false.",
+        "P ∧ Q is true if and only if both P and Q are true.",
+        "P ∨ Q is true if and only if P, Q, or both are true.",
+        "P ⇒ Q is true unless P is true and Q is false.",
+        "P ⇔ Q is true if and only if P and Q have the same truth value."
+      ]
+    },
+    {
+      "title": "Three common confusions",
+      "points": [
+        "∨ is inclusive. Exclusive or (xor) is different: it is false when both sides are true.",
+        "P ⇒ Q does not need any link of cause or relevance. The sentence '5 is odd implies Tokyo is the capital of Japan' is true in propositional logic.",
+        "If the premise P is false, then P ⇒ Q is true whatever Q is. The implication only makes a claim when P is true."
+      ],
+      "paragraphs": [
+        "Only one row of the implication table is false: P true and Q false."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "How many models does a knowledge base with three proposition symbols have?",
+      "options": ["3", "6", "8", "9"],
+      "answer": 2,
+      "explanation": "Each symbol can be true or false, so 3 symbols give 2 × 2 × 2 = 8 models."
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "Which assignment of P and Q makes P ⇒ Q false?",
+      "options": ["P false, Q false", "P false, Q true", "P true, Q false", "P true, Q true"],
+      "answer": 2,
+      "explanation": "P ⇒ Q is false only when P is true and Q is false."
+    },
+    {
+      "id": 3,
+      "type": "truefalse",
+      "question": "If P is false, then P ⇒ Q is true whatever the truth value of Q.",
+      "answer": true,
+      "explanation": "An implication with a false premise makes no claim, so it counts as true."
+    },
+    {
+      "id": 4,
+      "type": "truefalse",
+      "question": "Exclusive or (xor) of P and Q is false when both P and Q are true.",
+      "answer": true,
+      "explanation": "Exclusive or is true when exactly one side is true. Inclusive ∨ is the one that is true when both are true."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "In the model where P is false, Q is false and R is true, what is the value of ¬P ∧ (Q ∨ R)?",
+      "options": ["True", "False"],
+      "answer": 0,
+      "explanation": "¬P is true. Q ∨ R is true because R is true. True ∧ True is True."
+    },
+    {
+      "id": 6,
+      "type": "match",
+      "question": "Match each sentence to its meaning.",
+      "pairs": [
+        { "left": "P ⇒ Q", "right": "False only when P is true and Q is false" },
+        { "left": "P ⇔ Q", "right": "True when P and Q have the same truth value" },
+        { "left": "P ∨ Q", "right": "True when P, Q, or both are true" },
+        { "left": "P ∧ Q", "right": "True only when both P and Q are true" }
+      ],
+      "explanation": "These four are the core truth-table definitions. Learn them as a set, because most later topics rely on them."
+    }
+  ]
+}

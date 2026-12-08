@@ -5,7 +5,7 @@ loginForm.addEventListener('submit', async (event) => {
   event.preventDefault();
   loginError.textContent = '';
 
-  const button = loginForm.querySelector('button');
+  const button = loginForm.querySelector('button[type="submit"]');
   button.disabled = true;
 
   try {

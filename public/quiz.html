@@ -3,48 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quiz | Propositional Logic Tutor</title>
+  <title>Quiz | LogiTutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-  <header class="topbar">
-    <h1>Propositional Logic Tutor</h1>
-    <div>
-      <span class="muted">Signed in as <strong id="userName">...</strong></span>
-      <button id="logoutBtn" class="secondary" type="button">Log out</button>
+<body class="dash">
+  <main class="page">
+    <div class="page-top">
+      <a class="back-link" href="/">← Back to dashboard</a>
+      <span class="chip-label" id="setLabel">Loading quiz...</span>
     </div>
-  </header>
 
-  <main>
-    <div class="card" id="quiz">
-      <p class="muted"><a href="/">← Back to dashboard</a></p>
-      <p class="muted" id="setLabel">Loading quiz...</p>
-      <p class="muted" id="counter"></p>
-      <h2 id="questionText"></h2>
+    <section class="panel" id="quiz">
+      <div class="slide-meta" id="counter"></div>
+      <h2 id="questionText" class="slide-title"></h2>
 
       <div id="answers"></div>
       <p id="feedback" class="feedback"></p>
 
       <div class="nav">
         <span></span>
-        <button id="checkBtn" type="button" disabled>Check answer</button>
-        <button id="nextBtn" type="button" hidden>Next</button>
+        <button id="checkBtn" class="btn-solid" type="button" disabled>Check answer</button>
+        <button id="nextBtn" class="btn-solid" type="button" hidden>Next</button>
       </div>
-    </div>
+    </section>
 
-    <div class="card" id="result" hidden>
+    <section class="panel result" id="result" hidden>
+      <div class="result-mark" aria-hidden="true">✓</div>
       <h2>Quiz complete</h2>
       <p>Your score: <strong id="finalScore"></strong></p>
       <p id="saveStatus" class="muted"></p>
       <div class="nav">
-        <button id="retryBtn" class="secondary" type="button">Try again</button>
-        <a class="tile-link" href="/">Back to dashboard</a>
+        <button id="retryBtn" class="btn-ghost" type="button">Try again</button>
+        <a class="btn-solid btn-link-solid" href="/">Back to dashboard</a>
       </div>
-    </div>
+    </section>
   </main>
 
+  <script src="/js/shell.js"></script>
+  <script src="/js/password-toggle.js"></script>
   <script src="/js/auth.js"></script>
+  <script src="/js/user-menu.js"></script>
   <script src="/js/quiz.js"></script>
-  <script src="/js/chat.js"></script>
 </body>
 </html>

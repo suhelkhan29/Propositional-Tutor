@@ -3,34 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Learn | Propositional Logic Tutor</title>
+  <title>Learn | LogiTutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
 </head>
-<body>
-  <header class="topbar">
-    <h1>Propositional Logic Tutor</h1>
-    <div>
-      <span class="muted">Signed in as <strong id="userName">...</strong></span>
-      <button id="logoutBtn" class="secondary" type="button">Log out</button>
+<body class="dash">
+  <main class="page">
+    <div class="page-top">
+      <a class="back-link" href="/">← Back to dashboard</a>
+      <span class="chip-label" id="setLabel">Loading lesson...</span>
     </div>
-  </header>
 
-  <main>
-    <div class="card">
-      <p class="muted"><a href="/">← Back to dashboard</a></p>
-      <p class="muted" id="setLabel">Loading lesson...</p>
-      <h2 id="slideTitle"></h2>
+    <section class="panel learn-panel">
+      <div class="slide-meta" id="counter"></div>
+      <h2 id="slideTitle" class="slide-title"></h2>
       <div id="slideBody" class="slide-body"></div>
-      <p class="muted" id="counter"></p>
+
+      <div class="progress-dots" id="dots" aria-hidden="true"></div>
 
       <div class="nav">
-        <button id="prevBtn" class="secondary" type="button" disabled>Previous</button>
-        <button id="nextBtn" type="button" disabled>Next</button>
+        <button id="prevBtn" class="btn-ghost" type="button" disabled>Previous</button>
+        <button id="nextBtn" class="btn-solid" type="button" disabled>Next</button>
       </div>
-    </div>
+    </section>
   </main>
 
+  <script src="/js/shell.js"></script>
+  <script src="/js/password-toggle.js"></script>
   <script src="/js/auth.js"></script>
+  <script src="/js/user-menu.js"></script>
   <script src="/js/slides.js"></script>
   <script src="/js/chat.js"></script>
 </body>

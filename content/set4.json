@@ -1,0 +1,88 @@
+
+{
+  "id": 4,
+  "title": "Set 4: Validity, entailment and model checking",
+  "source": "Russell & Norvig, Artificial Intelligence: A Modern Approach, 3rd ed., Sections 7.4.4 and 7.5",
+  "slides": [
+    {
+      "title": "Entailment and model checking",
+      "paragraphs": [
+        "KB ⊨ α (the knowledge base entails α) means that α is true in every model in which KB is true.",
+        "Model checking decides entailment in three steps: list every model, keep the models where KB is true, and check whether α is true in each of them.",
+        "This is the TT-ENTAILS algorithm. It is sound because it follows the definition of entailment, and complete because it always stops, since there are only finitely many models."
+      ]
+    },
+    {
+      "title": "Valid, satisfiable and contradictory sentences",
+      "points": [
+        "Valid: true in every model. Example: P ∨ ¬P. Valid sentences are also called tautologies, and they are equivalent to True.",
+        "Satisfiable: true in at least one model.",
+        "Contradiction: false in every model. Example: P ∧ ¬P."
+      ],
+      "paragraphs": [
+        "Deduction theorem: α ⊨ β if and only if the sentence (α ⇒ β) is valid. So an entailment question can be answered by checking validity."
+      ]
+    },
+    {
+      "title": "Example: the Wumpus knowledge base",
+      "paragraphs": [
+        "Take these five sentences: R1: ¬P1,1. R2: B1,1 ⇔ (P1,2 ∨ P2,1). R3: B2,1 ⇔ (P1,1 ∨ P2,2 ∨ P3,1). R4: ¬B1,1. R5: B2,1.",
+        "Seven symbols give 128 models, and only 3 of them make all five sentences true. In all three, P1,2 is false. So KB ⊨ ¬P1,2, which means there is no pit in [1,2].",
+        "P2,2 is true in two of the three models and false in one, so KB does not entail P2,2, and it does not entail ¬P2,2 either. We cannot yet tell whether there is a pit in [2,2].",
+        "Model checking takes O(2^n) time for n symbols. Propositional entailment is co-NP-complete, so no known algorithm avoids exponential worst-case time."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "A sentence that is true in every model is called:",
+      "options": ["Satisfiable", "Valid (a tautology)", "A contradiction", "Contingent"],
+      "answer": 1,
+      "explanation": "A sentence true in every model is valid. Valid sentences are also called tautologies."
+    },
+    {
+      "id": 2,
+      "type": "truefalse",
+      "question": "The sentence P ∨ ¬P is valid.",
+      "answer": true,
+      "explanation": "P is either true or false, so P ∨ ¬P is true in every model."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "question": "Which description fits a contradiction?",
+      "options": ["True in at least one model", "True in every model", "False in every model", "True in exactly half the models"],
+      "answer": 2,
+      "explanation": "A contradiction is false in every model. For example, P ∧ ¬P."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "question": "By the deduction theorem, α ⊨ β holds if and only if which sentence is valid?",
+      "options": ["α ⇒ β", "α ∧ β", "α ∨ β", "α ⇔ β"],
+      "answer": 0,
+      "explanation": "The deduction theorem says α ⊨ β if and only if (α ⇒ β) is valid. This lets us check entailment as validity."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "In the Wumpus knowledge base with sentences R1 to R5, does KB entail ¬P1,2?",
+      "options": ["Yes, KB entails ¬P1,2", "No, there is a pit in [1,2]", "Only if P2,2 is known", "Entailment cannot be checked with models"],
+      "answer": 0,
+      "explanation": "Of the 3 models where KB is true, P1,2 is false in all three. So KB entails ¬P1,2."
+    },
+    {
+      "id": 6,
+      "type": "match",
+      "question": "Match each sentence to its category.",
+      "pairs": [
+        { "left": "P ∨ ¬P", "right": "Valid (true in every model)" },
+        { "left": "P ∧ ¬P", "right": "Contradiction (false in every model)" },
+        { "left": "P ∧ Q", "right": "Satisfiable but not valid" }
+      ],
+      "explanation": "P ∨ ¬P is true in every model. P ∧ ¬P is false in every model. P ∧ Q is true in one model (P and Q both true), but false in others, so it is not valid."
+    }
+  ]
+}

@@ -12,7 +12,7 @@ registerForm.addEventListener('submit', async (event) => {
     return;
   }
 
-  const button = registerForm.querySelector('button');
+  const button = registerForm.querySelector('button[type="submit"]');
   button.disabled = true;
 
   try {
